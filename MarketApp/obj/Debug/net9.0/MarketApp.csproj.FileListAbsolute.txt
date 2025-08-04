@@ -1,0 +1,14 @@
+/Users/subarnajoshi/MarketApp/MarketApp/obj/Debug/net9.0/MarketApp.GeneratedMSBuildEditorConfig.editorconfig
+/Users/subarnajoshi/MarketApp/MarketApp/obj/Debug/net9.0/MarketApp.AssemblyInfoInputs.cache
+/Users/subarnajoshi/MarketApp/MarketApp/obj/Debug/net9.0/MarketApp.AssemblyInfo.cs
+/Users/subarnajoshi/MarketApp/MarketApp/obj/Debug/net9.0/MarketApp.csproj.CoreCompileInputs.cache
+/Users/subarnajoshi/MarketApp/MarketApp/bin/Debug/net9.0/MarketApp
+/Users/subarnajoshi/MarketApp/MarketApp/bin/Debug/net9.0/MarketApp.deps.json
+/Users/subarnajoshi/MarketApp/MarketApp/bin/Debug/net9.0/MarketApp.runtimeconfig.json
+/Users/subarnajoshi/MarketApp/MarketApp/bin/Debug/net9.0/MarketApp.dll
+/Users/subarnajoshi/MarketApp/MarketApp/bin/Debug/net9.0/MarketApp.pdb
+/Users/subarnajoshi/MarketApp/MarketApp/obj/Debug/net9.0/MarketApp.dll
+/Users/subarnajoshi/MarketApp/MarketApp/obj/Debug/net9.0/refint/MarketApp.dll
+/Users/subarnajoshi/MarketApp/MarketApp/obj/Debug/net9.0/MarketApp.pdb
+/Users/subarnajoshi/MarketApp/MarketApp/obj/Debug/net9.0/MarketApp.genruntimeconfig.cache
+/Users/subarnajoshi/MarketApp/MarketApp/obj/Debug/net9.0/ref/MarketApp.dll
